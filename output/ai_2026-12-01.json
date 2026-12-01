@@ -1,0 +1,552 @@
+{
+  "newsletter": {
+    "name": "AI Weekly Digest",
+    "type": "ai",
+    "generated_at": "2026-12-01T03:39:07.819385",
+    "item_count": 20
+  },
+  "items": [
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source_type": "rss",
+      "source_name": "Hugging Face Blog",
+      "published_at": "2026-11-30T22:15:02",
+      "summary": "",
+      "content": "",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "hugging-face-blog"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.7701771305612599
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source_type": "rss",
+      "source_name": "Google AI Blog",
+      "published_at": "2026-11-30T17:00:00",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "content": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "google-ai-blog",
+        "gemini models",
+        "google deepmind",
+        "developer tools",
+        "ai"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.7654891346222717
+    },
+    {
+      "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+      "url": "https://arxiv.org/abs/2611.39246v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-11-29T02:22:09",
+      "summary": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical alternative for constructing computer-use benchmarks without direct access to these applications. We present Screen2Bench, a multi-agent orchestrator implemented as a Claude Code plugin that automatically constructs computer-use benchmarks from screen recordings by reconstructing interactive environments and generating evaluation tasks with executable verifiers. Screen2Bench coordinates specialized agents to reconstruct recorded interfaces, independently assess their fidelity, and validate task verifiers against correct and incorrect task executions. To systematically assess the quality of the resulting benchmarks, we evaluate environment fidelity and task quality using multiple metrics and introduce two measures: task preference, which assesses how well generated tasks cover and evaluate r...",
+      "content": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical alternative for constructing computer-use benchmarks without direct access to these applications. We present Screen2Bench, a multi-agent orchestrator implemented as a Claude Code plugin that automatically constructs computer-use benchmarks from screen recordings by reconstructing interactive environments and generating evaluation tasks with executable verifiers. Screen2Bench coordinates specialized agents to reconstruct recorded interfaces, independently assess their fidelity, and validate task verifiers against correct and incorrect task executions. To systematically assess the quality of the resulting benchmarks, we evaluate environment fidelity and task quality using multiple metrics and introduce two measures: task preference, which assesses how well generated tasks cover and evaluate recorded workflows, and check strength, inspired by mutation testing in software engineering, which quantifies the extent to which task verifiers detect incorrectly entered values. We evaluate our approach across three simulated healthcare applications by comparing Claude Code with and without the plugin under matched conditions, using identical screen recordings, base models (Claude Opus 5.5, Claude Sonnet 5.5, or Claude Haiku 5.5), and model effort levels. With Claude Opus 5.5, Screen2Bench wins 71 of 72 metric-level comparisons, including all comparisons on environment fidelity, with one tie and no losses. It wins 67 of 72 with Claude Sonnet 5.5 and 64 of 72 with Claude Haiku 5.5. These findings demonstrate the potential of reconstructing interactive environments and verifiable evaluation tasks from screen recordings to support scalable and reproducible benchmarking of computer-use agents.",
+      "author": "Yash Maheshwari, Kaustubh D. Dhole, Suhana Bedi, Nigam H. Shah",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39246v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39246v1.pdf",
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.SE"
+        ],
+        "all_authors": [
+          "Yash Maheshwari",
+          "Kaustubh D. Dhole",
+          "Suhana Bedi",
+          "Nigam H. Shah"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.7309973195997024
+    },
+    {
+      "title": "Right Domain, Wrong Code: Benchmarking LLMs on Multilingual Hierarchical Code Assignment",
+      "url": "https://arxiv.org/abs/2611.39164v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CL]",
+      "published_at": "2026-11-28T23:31:24",
+      "summary": "Can large language models reproduce the fine-grained distinctions of an established coding scheme? We introduce ManifestoBench, a multilingual benchmark derived from the Comparative Manifesto Project (CMP), with 150,000 code-stratified, human-coded quasi-sentences from 513 election manifestos in 48 countries, 32 document languages, and 56 codes nested in seven policy domains. We evaluate eight API models across four families. Four cost-efficient models achieve 21.1-34.3% exact-code accuracy and 38.4-57.0% domain accuracy. On a paired 30,000-instance subset, four stronger models achieve 30.9-48.4% exact-code accuracy and 53.1-65.4% domain accuracy. For the four cost-efficient models, predicting the domain before the code improves exact accuracy by 0.8-8.6 percentage points; supplying the gold domain and restricting the candidate set yields 50.2-55.4% exact accuracy. Reasoning gains vary by model. A training-screened ManifestoBERTa reference reaches 51.9% on a separate paired subset. Tak...",
+      "content": "Can large language models reproduce the fine-grained distinctions of an established coding scheme? We introduce ManifestoBench, a multilingual benchmark derived from the Comparative Manifesto Project (CMP), with 150,000 code-stratified, human-coded quasi-sentences from 513 election manifestos in 48 countries, 32 document languages, and 56 codes nested in seven policy domains. We evaluate eight API models across four families. Four cost-efficient models achieve 21.1-34.3% exact-code accuracy and 38.4-57.0% domain accuracy. On a paired 30,000-instance subset, four stronger models achieve 30.9-48.4% exact-code accuracy and 53.1-65.4% domain accuracy. For the four cost-efficient models, predicting the domain before the code improves exact accuracy by 0.8-8.6 percentage points; supplying the gold domain and restricting the candidate set yields 50.2-55.4% exact accuracy. Reasoning gains vary by model. A training-screened ManifestoBERTa reference reaches 51.9% on a separate paired subset. Taken together, these results show that broad-domain recognition can mask substantial error in the final code. This distinction is especially consequential when the label space is fixed by an external institution: the model must reproduce the scheme as it stands. ManifestoBench therefore releases hierarchy-aware metrics, paired diagnostic conditions, prompts, and reproducible evaluation code.",
+      "author": "Junjie Li, Jun Fang",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CL",
+        "cs.CL"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39164v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39164v1.pdf",
+        "categories": [
+          "cs.CL"
+        ],
+        "all_authors": [
+          "Junjie Li",
+          "Jun Fang"
+        ],
+        "primary_category": "cs.CL"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.7284563967127976
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source_type": "rss",
+      "source_name": "Hugging Face Blog",
+      "published_at": "2026-11-26T11:37:17",
+      "summary": "",
+      "content": "",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "hugging-face-blog"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.6749725174402282
+    },
+    {
+      "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-11-30T16:40:30",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here . A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation ove...",
+      "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here . A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence. What happened? Last week, the influential computer scientist and blogger Scott Aaronson posted that he was \u201cvirtually certain\u201d the frontier AI labs Anthropic and OpenAI had one or more \u201cbombshells\u201d that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources. The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5.  This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change. Why does this matter? The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Multiplying two numbers together is easy, but working backwards from the product to find them is exceptionally hard. It\u2019s this lopsidedness that protects much online data. Mathematicians make a distinction between problems that can be solved in \u201cpolynomial time\u201d\u2014meaning that they grow harder at a manageable and predictable rate\u2014and those that cannot. There is already an algorithm\u2014Shor\u2019s algorithm\u2014that can do factoring in polynomial time, but it requires a quantum computer that has not yet been built.  Security experts have long been warning about \u201cQ-Day\u201d\u2014a quantum apocalypse where encryption breaks down, online systems become vulnerable, and state secrets spill out into the public domain. There have also been rumors that state actors have been stockpiling encrypted data in the hopes that a future quantum computer could crack it.  Factoring large numbers in polynomial time would, theoretically, mean that RSA encryption could be broken without waiting for quantum hardware to be good enough. It\u2019s also been rumored that elliptic curve cryptography, another widely used form of encryption, could be under threat. More broadly, if AI can solve a problem like factoring in polynomial time rather than \u201cexponential time,\u201d it suggests that many other mathematical problems could be much more easily solvable than previously thought. Is this credible? Probably. There have been some astonishing mathematical breakthroughs in AI in recent weeks. Most notably, the Riemann hypothesis\u2014arguably the most important unsolved problem in math\u2014was solved by a mathematician employed by Anthropic, Levent Alp\u00f6ge, in partnership with Claude. And the rumors didn\u2019t come from nowhere: In September, an Anthropic engineer named Steve Weis used Claude to help factor a 270-digit number\u2014although he did it not by discovering a new algorithm but by using AI to help coordinate computing capacity.  Earlier this month, researchers at Google DeepMind reported that AI agents working under human supervision had found two weaknesses in 1,024-bit RSA systems. So it\u2019s clearly something the frontier labs are putting resources behind.  What\u2019s going on could also be something entirely unrelated to RSA encryption. Another rumor suggests that lattice-based cryptography, which has been used as a replacement for RSA in some post-quantum cryptography systems, could be under threat.  How bad is this? It\u2019s too early to tell, but there are a few reasons not to panic. Even if AI has discovered an algorithm that can solve factoring in polynomial time\u2014and right now there\u2019s no evidence of that beyond rumors\u2014it doesn\u2019t necessarily mean the algorithm will actually be able to factor large numbers quickly enough to be useful. It could still take thousands of years of computing time on the world\u2019s best supercomputer, which\u2014no offense\u2014no one is going to be deploying to crack into your Instagram DMs.  What\u2019s more, because of the threat posed by Shor\u2019s algorithm, much of today\u2019s web traffic has already switched over to post-quantum key exchange, which doesn\u2019t rely on factoring. Large messaging platforms like iMessage and WhatsApp don\u2019t rely on RSA either.  It\u2019s possible that AI could make breaking down the math underpinning post-quantum encryption easier too, but there\u2019s no compelling evidence of that just yet. Finally, if the rumors are indeed true, it seems the frontier labs are being relatively responsible and not releasing the algorithm to the public. But on the other hand \u2026 This could be only the beginning. Proving that factoring can be solved in polynomial time could open the floodgates to more efficient factoring algorithms that can be run without access to huge computing power. The other foundations of cryptography could follow the same path.  State-sponsored cyberattacks and hacks could become a lot easier, and we might move toward a post-security world where it\u2019s difficult to trust that the messages you receive are coming from where you think they are. Any intelligence agency that has been stockpiling encrypted data might suddenly be able to read it, without waiting for a quantum computer.  A lot of systems have been upgraded from RSA, which should buy a bit of time, but some systems cannot be modernized so easily: hospital networks, critical infrastructure, air traffic control. This is all extremely speculative, though\u2014and the same AI systems that are breaking new ground in mathematics could help design even more effective methods for securing data.  What will happen next? Anthropic and OpenAI are yet to comment on the rumors or release any confirmation that they are true or false. Other recent rumors about mathematical breakthroughs have generally been confirmed quickly by the people involved. On Sunday, Steve Weis, the Anthropic software engineer who used Claude to factor RSA-896, posted the link to the website for the newly formed Cryptography Incident Review Group, a group of 21 cryptographers \u201caiming to review and help navigate cryptanalytic advances.\u201d There\u2019s a link on the site to a forthcoming statement, which has not yet been published. Weis later clarified this group is not officially linked to Anthropic and that his post was not intended to be an announcement of anything.  On Monday, Nadim Kobeissi, a cryptographer in Paris, claimed to have seen a copy of a cryptanalytic result that Anthropic plans to publish in the next 24 hours. He posted on X that it was \u201cvery significant\u201d but did not concern RSA.",
+      "author": "Amit Katwala",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence",
+        "mit technology review explains",
+        "summary"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.5481481481481482,
+      "final_score": 0.5844582152612434
+    },
+    {
+      "title": "Semantic Apertures: Recognizing Structure Under Competing Visual Content",
+      "url": "https://arxiv.org/abs/2611.39184v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-11-29T00:40:54",
+      "summary": "An object's outline can provide cues to its identity even when it reveals unrelated visual content, as in a shape wiped into a fogged mirror. We introduce Semantic Apertures, a benchmark of 14,400 composites built from 600 photographs across 100 categories, in which a target-derived aperture exposes independently assigned scene content through heavy fog, allowing us to examine structural recognition under altered visibility and visual appearance. Across eight frozen checkpoints, top-1 accuracy falls from 12.44--65.06% on isolated structure to 0.17--23.08% on final composites. A matched construction ladder shows that the placement stage largely preserves recognition, while accuracy collapses at the heavy-fog stage. In a separate ten-choice human study on 500 selected final composites, image-macro accuracy reaches 69.83%. Paired interventions show that correct geometry still increases target evidence, even as changes to the exposed (carrier) content alter predictions. Shape-trained linea...",
+      "content": "An object's outline can provide cues to its identity even when it reveals unrelated visual content, as in a shape wiped into a fogged mirror. We introduce Semantic Apertures, a benchmark of 14,400 composites built from 600 photographs across 100 categories, in which a target-derived aperture exposes independently assigned scene content through heavy fog, allowing us to examine structural recognition under altered visibility and visual appearance. Across eight frozen checkpoints, top-1 accuracy falls from 12.44--65.06% on isolated structure to 0.17--23.08% on final composites. A matched construction ladder shows that the placement stage largely preserves recognition, while accuracy collapses at the heavy-fog stage. In a separate ten-choice human study on 500 selected final composites, image-macro accuracy reaches 69.83%. Paired interventions show that correct geometry still increases target evidence, even as changes to the exposed (carrier) content alter predictions. Shape-trained linear probes transfer poorly to final composites (1.33--12.21%), whereas separately fitted Final-trained probes recover partial target-category information (up to 36.35%) within the tested rendering distribution. On the 498 images scored by both endpoints, using the same ten options, gpt-6-luna and gemini-3.8-flash reach 51.6% and 79.3% Final-target accuracy. GPT falls short of the human rate and Gemini exceeds it, while both lose recognition under composition. Together, these findings distinguish cross-view readout portability from within-view category decodability without establishing that the recovered information is specifically geometric.",
+      "author": "Kianoosh Vadaei, Melika Shirian, Mohammad Sabokrou",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39184v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39184v1.pdf",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Kianoosh Vadaei",
+          "Melika Shirian",
+          "Mohammad Sabokrou"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 0.5425925925925926,
+      "final_score": 0.5465276601536045
+    },
+    {
+      "title": "Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?",
+      "url": "https://arxiv.org/abs/2611.39243v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CV]",
+      "published_at": "2026-11-29T02:14:43",
+      "summary": "Multimodal agents increasingly work through long sequences of visual tasks. What happens when a recurring pattern lies outside the task? A home robot fetching household items might encounter Harry Potter books, clothing, and collectibles across different rooms. Can it connect those observations, retain them through memory compaction, and use or communicate the pattern when appropriate? In multi-agent systems, observations may be split across subagents, and the pattern may only become apparent when an orchestrator connects them. We introduce Periphery-Bench, a benchmark built from procedurally generated household environments viewed from an agent's perspective. Agents carry out 24 household tasks while unannounced patterns develop alongside them. Some remain incidental, some become useful later, and others are spurious or eventually break. Matched environments preserve the primary tasks while disrupting the relationships that define the patterns. We measure what emerges spontaneously in...",
+      "content": "Multimodal agents increasingly work through long sequences of visual tasks. What happens when a recurring pattern lies outside the task? A home robot fetching household items might encounter Harry Potter books, clothing, and collectibles across different rooms. Can it connect those observations, retain them through memory compaction, and use or communicate the pattern when appropriate? In multi-agent systems, observations may be split across subagents, and the pattern may only become apparent when an orchestrator connects them. We introduce Periphery-Bench, a benchmark built from procedurally generated household environments viewed from an agent's perspective. Agents carry out 24 household tasks while unannounced patterns develop alongside them. Some remain incidental, some become useful later, and others are spurious or eventually break. Matched environments preserve the primary tasks while disrupting the relationships that define the patterns. We measure what emerges spontaneously in agents' behavior, memory, and subagent handoffs, and separately probe what agents identify when explicitly asked after the tasks. We evaluate four multimodal agents. With the shortcut present, three agents go to the room holding the requested item first 14 to 26 percentage points more often. None tells the owner about the shortcut. Across 60 standard pattern-on episodes, one warning about a growing hazard reaches the owner. All four agents identify the hazard as growing when shown how it develops and explicitly asked. Asking agents to tell the owner about any pattern increases what they notice and also leads them to report patterns that are absent. Periphery-Bench asks what agents discover from experience when nobody tells them what to look for.",
+      "author": "Md Awsafur Rahman, Bowen Zhang, Umang Garg, B. S. Manjunath",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CV",
+        "cs.CV"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39243v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39243v1.pdf",
+        "categories": [
+          "cs.CV"
+        ],
+        "all_authors": [
+          "Md Awsafur Rahman",
+          "Bowen Zhang",
+          "Umang Garg",
+          "B. S. Manjunath"
+        ],
+        "primary_category": "cs.CV"
+      },
+      "relevance_score": 0.5277777777777778,
+      "final_score": 0.5419978153258929
+    },
+    {
+      "title": "Per-Light Reshading Learned from Single Images",
+      "url": "https://arxiv.org/abs/2611.39225v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CV]",
+      "published_at": "2026-11-29T01:46:12",
+      "summary": "To relight a room, you act on lights: switch on a ceiling light, dim a lamp and so on. Relighting a photograph should be the same. Given a single still image, we propose a model that produces a per-light decomposition: it recovers the parameters of each luminaire (light-emitting object, windows included) visible in the scene. Each luminaire has an associated shading layer, computed using physical considerations from the parameters. Editing the parameters -- changing the colour of a light, say -- yields a corresponding edit to the shading layer and so the image, in about 0.1 ms, roughly 20,000 times faster than the fastest method that reports a time. The model is learned from single images of real scenes. Our training uses no rendered scenes, multi-illumination captures or per-light labels, so our model applies to a situation where an agent just observes the world in which it moves. We built a small multi-illumination benchmark of real pictures of real scenes. Extensive experimental com...",
+      "content": "To relight a room, you act on lights: switch on a ceiling light, dim a lamp and so on. Relighting a photograph should be the same. Given a single still image, we propose a model that produces a per-light decomposition: it recovers the parameters of each luminaire (light-emitting object, windows included) visible in the scene. Each luminaire has an associated shading layer, computed using physical considerations from the parameters. Editing the parameters -- changing the colour of a light, say -- yields a corresponding edit to the shading layer and so the image, in about 0.1 ms, roughly 20,000 times faster than the fastest method that reports a time. The model is learned from single images of real scenes. Our training uses no rendered scenes, multi-illumination captures or per-light labels, so our model applies to a situation where an agent just observes the world in which it moves. We built a small multi-illumination benchmark of real pictures of real scenes. Extensive experimental comparison using both current image metrics and human preferences reveals that our method outperforms alternatives trained on single-illumination data.",
+      "author": "Kuan Sheng Chen, Svetlana Lazebnik, David Forsyth",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CV",
+        "cs.CV"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39225v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39225v1.pdf",
+        "categories": [
+          "cs.CV"
+        ],
+        "all_authors": [
+          "Kuan Sheng Chen",
+          "Svetlana Lazebnik",
+          "David Forsyth"
+        ],
+        "primary_category": "cs.CV"
+      },
+      "relevance_score": 0.5277777777777778,
+      "final_score": 0.5415734601319444
+    },
+    {
+      "title": "Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps in Code and Math",
+      "url": "https://arxiv.org/abs/2611.38593v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.LG]",
+      "published_at": "2026-11-28T07:13:07",
+      "summary": "In on-policy distillation, a teacher scores the reasoning its student writes, including choices the teacher would rarely make itself. We compared two ways to choose that teacher. One uses the teacher's own benchmark score. The other uses the mean log probability it assigns to the starting student's reasoning tokens. In each domain we trained a fresh copy of the same student with each teacher. One teacher was the student's future self, a copy of the starting model that had already improved through reinforcement learning. On 172 competitive programming problems, this teacher assigned the highest probability on average to the student's choices and raised its mean score from 7.10 to 13.55 out of 100. With either of two stronger teacher models, the student's mean score fell below 4. A separate Flash recipe first trained the student on demonstrations. Adding program execution rewards gave no clear gain over its best distillation checkpoint. We identified the ranking retrospectively on code a...",
+      "content": "In on-policy distillation, a teacher scores the reasoning its student writes, including choices the teacher would rarely make itself. We compared two ways to choose that teacher. One uses the teacher's own benchmark score. The other uses the mean log probability it assigns to the starting student's reasoning tokens. In each domain we trained a fresh copy of the same student with each teacher. One teacher was the student's future self, a copy of the starting model that had already improved through reinforcement learning. On 172 competitive programming problems, this teacher assigned the highest probability on average to the student's choices and raised its mean score from 7.10 to 13.55 out of 100. With either of two stronger teacher models, the student's mean score fell below 4. A separate Flash recipe first trained the student on demonstrations. Adding program execution rewards gave no clear gain over its best distillation checkpoint. We identified the ranking retrospectively on code and tested it prospectively on competition math. The future-self student finished 7.0 percentage points ahead of the student taught by a stronger 32B model.",
+      "author": "Zhiyuan Ma",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.LG",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.38593v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.38593v1.pdf",
+        "categories": [
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Zhiyuan Ma"
+        ],
+        "primary_category": "cs.LG"
+      },
+      "relevance_score": 0.5592592592592592,
+      "final_score": 0.53760231280291
+    },
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-11-30T12:09:28",
+      "summary": null,
+      "content": null,
+      "author": "nvmdbljstm",
+      "score": 1039,
+      "num_comments": 350,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50698797,
+        "hn_url": "https://news.ycombinator.com/item?id=50698797",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 0.044444444444444446,
+      "final_score": 0.4266114844610527
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-11-30T18:19:07",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alp\u00f6ge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most ...",
+      "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alp\u00f6ge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. \u201cIt is an amazing moment in the history of mathematics,\u201d Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: \u201cIt\u2019s a surprise, but it\u2019s a surprise of a kind that I\u2019ve got used to.\u201d The question now, Gowers said, is what\u2019s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. \u201cBecause the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,\u201d he said. \u201cIt\u2019s not clear what\u2019s going to happen now.\u201d Gowers is not the only person wondering. The internet is awash with wild-eyed speculation . In one current argument, this year\u2019s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life. Just days after Alp\u00f6ge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that\u2019s true (and, please note, that\u2019s a big \u201cif)\u201d, then everything from web browsing to banking to Pete Hegseth\u2019s private Signal chats could be derailed overnight. Read my colleague Amit\u2019s explainer to get up to speed on everything you need to know. On a brighter note, many are betting that AI will now come for biology as well. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. That\u2019s certainly the stated goal of all the main labs. \u201cIf today we look at things like cancer, Alzheimer\u2019s, heart disease, mental illness\u2014these will be relics of the past in, I think, less than a decade,\u201d Anthropic CEO Dario Amodei said in a recent IPO promo reel . Amodei\u2019s words echo those of DeepMind cofounder Demis Hassabis, now CEO of the drug-development spinout Isomorphic. Last year, Hassabis told Scott Pelley on 60 Minutes that with the help of AI we might be able to cure all diseases within the next decade or so. To that end, AI firms are hiring biologists and buying startups with expertise in the messy and painstaking parts of drug development. Anthropic has set up its own wet lab . In October, OpenAI bought Orchestra Bio , a startup that builds agents that help monitor and manage the drug development pipeline. The last few years have seen a lot of money thrown at AI-assisted drug development. AI can help select the most promising molecules, saving time in the early stages of the process . Dozens of fast-tracked drugs designed with the help of AI are now going through clinical trials. But that\u2019s where many could fail. The trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies). As Yann LeCun, former chief AI scientist at Meta and now CEO of the startup Advanced Machine Intelligence Labs, wrote on LinkedIn last week: \u201cThe speed of progress we\u2019ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.\u201d Vas Narasimhan, CEO of the pharma giant Novartis (and a board member at Anthropic), has also poured cold water on the hype. AI won\u2019t cure cancer in the next 10 years, he told the Financial Times last week: \u201cThe real underlying issue we face is that we only understand about, we would argue, 5% of what goes on in the human body.\u201d In other words, there is no way to avoid running trials to learn exactly what a drug does. There just isn\u2019t the data to train models to jump straight to an answer in biology the way there is in math. At best it might be possible to cut the average time it takes to develop a drug from 12 years to eight, said Narasimhan.   Here\u2019s one way to think about what math means for medicine. Perhaps the AI industry is at a threshold similar to the one it was at in 2016. DeepMind had just taken game-playing AI as far as it could go with AlphaZero, a model that stunned the world by beating a human grand master at the complex boardgame Go. Nobody had seen this coming. What would be next? On the back of that win, DeepMind switched gears and started to apply its technology to the problem of protein folding . The result was AlphaFold (and a Nobel Prize for Hassabis and co-creator John Jumper). It was a clear breakthrough. AlphaFold has since become an everyday tool for scientists around the world. But it has not by itself helped cure any diseases. \u201cWe\u2019ve had a summer of very significant surprises, it just felt like a natural next step,\u201d Gower said at last week\u2019s conference, speaking about the Riemann hypothesis. But medicine is not the next step after math. It will require slow and careful work to bridge that gap.",
+      "author": "Will Douglas Heaven",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence",
+        "the algorithm"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.08888888888888889,
+      "final_score": 0.4022220214947917
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-11-30T10:00:00",
+      "summary": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks\u2014or if they will remain forever obscure to us.  \u2014 Mary Beth Griggs, science editor, MIT Technolog...",
+      "content": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks\u2014or if they will remain forever obscure to us.  \u2014 Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don\u2019t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. \u201cIn the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,\u201d says Mario Krenn, who studies the use of AI in physics at the University of T\u00fcbingen. \u201cAnd the whole goal of physics is to understand everything from first principles. So it\u2019s absolutely unacceptable.\u201d  Krenn is no fatalist about this scenario, which he calls the \u201cdystopia of future science.\u201d We\u2019ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks \u2013 tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and student in this scenario have an advantage: Despite their different ages and levels of mathematical experience, they are both human. Deep neural networks, on the other hand, might solve problems in ways that are utterly alien to us.  Viewed from this angle, the problem of learning from deep neural networks resembles the conceit of Ted Chiang\u2019s novella \u201cStory of Your Life\u201d and its 2016 movie adaptation, Arrival . Both the film and the novella center on a linguist, Louise Banks, who is recruited by the US government to figure out how to communicate with a group of aliens who have arrived to Earth. The alien writing system isn\u2019t understandable by human minds. But over time, as she works with more and more of those images and continues to practice writing them, things start to shift: She begins to adopt a more alien perspective. Though the alien writing system is initially impenetrable to her in fundamental ways, Banks works with the parts of it that she can access to the best of her ability, and it is through those first points of contact that she eventually comes to understand the entire system on its own terms. A radical expansion of her understanding begins with baby steps. Perhaps we could make progress toward understanding the \u201calien perspectives\u201d of sophisticated deep neural networks in a similar way. One of the most visible advocates for this sort of approach is Been Kim, a Google DeepMind researcher who has been working in interpretability for over a decade. Back in 2018, Kim made waves at the Conference on Neural Information Processing Systems, the highlight of every neural network researcher\u2019s calendar, by sprinkling cold water on the field of interpretability research. Through careful testing, Kim and her colleagues had shown that some popular techniques, which purported to identify the portions of an input that were relevant to the decisions made by a neural network, provided no insight into how the network actually worked. The study helped Kim establish her reputation as a creative and rigorous interpretability researcher, but she told me that it also sparked an \u201cexistential crisis\u201d that she underwent a few years later. \u201cI was like, \u2018Okay, I\u2019ve been devoting my whole research life into interpretability and nothing is working, including everything that I did, and so I decided that maybe I should work on something else,\u2019\u201d she says. But Kim wasn\u2019t able to tear herself away. Understanding what neural networks have learned, and ensuring that humans can take advantage of that understanding, was simply too important. \u201cI kept coming back to this idea: But what about humans? Who\u2019s going to think about humans? Who\u2019s going to take the next step for humanity?\u201d she says. So Kim reoriented her research: Instead of trying to explain how a neural network works in its entirety, she wanted to find ways, however modest, of transferring at least some of the network\u2019s knowledge to humans. In defining her new approach, she took inspiration from pedagogy. A good teacher doesn\u2019t blindly impose their own framework for thinking about a problem on their student; rather, they realistically appraise what the student knows and consider how best to move their knowledge forward. Learning occurs in a theoretical space known as the \u201czone of proximal development,\u201d where students work with ideas and skills that they can\u2019t yet manage independently but can successfully navigate with instructor guidance. Kim\u2019s goal now is to locate the zone of proximal development in which humans can indeed learn from AI systems, and to devise ways for us to get there. If the human doesn\u2019t end up grasping how the AI system works in its entirety, that\u2019s okay. The point is just to learn something. To test this approach, Kim assigned the student role to some of humanity\u2019s most famed intellectual heavyweights: chess grandmasters. Their teacher was AlphaZero, a chessplaying system designed by Google DeepMind that was, for a time, the best computer chess system in the world and remains far stronger than any human player. Rather than attempt to divine AlphaZero\u2019s entire chess-playing strategy and communicate it to the grandmasters \u2013 a task that seems nearly impossible, given how immature the field of interpretability research still is \u2013 Kim worked to discover a few concepts that the network used to identify promising moves. These concepts, which were encoded in the network\u2019s neural activity patterns, had to satisfy a few criteria. They had to be new for human players, so Kim focused on concepts that were more closely associated with AlphaZero chess games than with human chess games. They also had to be teachable, so Kim tested whether they could be taught to a less sophisticated chess-playing network before showing them to human players. In this way, Kim targeted concepts that were neither too difficult nor too easy for the expert players\u2013squarely in their zone of proximal development. What Kim didn\u2019t do was check whether the concepts could be straightforwardly expressed in words. In fact, she didn\u2019t use words to teach the human players at all. Instead, she peered into AlphaZero as it played to identify sequences of moves in which the network appeared to be using each concept, and then she presented the players with the first board position in each sequence as a puzzle. After seeing a few examples of how AlphaZero solved the puzzles associated with a particular concept, the expert players seemed to get better at working with the concept themselves: Their puzzle performance improved. And, based on their commentary on the puzzles, they did seem to develop some explicit understanding of the ideas behind AlphaZero\u2019s moves \u2013 though it\u2019s difficult to evaluate how complete their understanding was. Kim\u2019s work suggests that learning from a sophisticated deep neural network is possible, even if the network uses concepts that aren\u2019t straightforwardly expressible in human language. But a strategy that works for chess might not work in other areas. There\u2019s no obvious equivalent of chess puzzles in science, and even if a scientist did gain the ability to apply some convoluted neural network concept to concrete problems, it is unlikely they would be satisfied if they couldn\u2019t fully express how they were solving those problems to their peers. There\u2019s no guarantee, then, that researchers will be able to learn anything from complex scientific neural networks. But Kim is motivated to try. \u201cI think there\u2019s a huge urgency,\u201d she says. \u201cI have five-year-old and two-year-old kids. They\u2019re going to live in a different world. I want them to be an expert in something and have that satisfaction of understanding something so deeply and [knowing] they made the progress. I want them to keep that agency.\u201d From the book The Prediction Revolution: AI and the Future of Science by Grace Huckins, to be published on December 3, 2026 by Cambridge University Press. Copyright \u00a9 2026 by Grace Huckins.",
+      "author": "Grace Huckins",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.08333333333333333,
+      "final_score": 0.3925724678831845
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-11-30T15:41:36",
+      "summary": "See also \n<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic...</a><p><a href=\"https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405\" rel=\"nofollow\">https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405</a>",
+      "content": null,
+      "author": "aklein",
+      "score": 534,
+      "num_comments": 720,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50701252,
+        "hn_url": "https://news.ycombinator.com/item?id=50701252",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 0.06111111111111111,
+      "final_score": 0.3919684941615965
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-11-30T13:00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an...",
+      "content": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graub\u00fcnden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research . Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind\u2014all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots . Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI added to the workflow from the Lucerne University of Applied Sciences and Arts in Zug and the Dalle Molle Institute for Artificial Intelligence in Ticino, a pioneer of AI and machine learning for decades. Breakthroughs from these labs increasingly turn into startups. Swiss robotics startups have raised $1.1 billion in venture capital since 2020 , with a peak of $419 million in 2025. Dealroom ranks ETH Zurich first in Europe for robotics spinout value : 32 spinouts worth a combined $2.9 billion. Since 2020, ETH alumni have founded 192 VC-backed deep tech startups, more than graduates of MIT or Stanford University . Among these startups are ANYbotics, RIVR\u2014later acquired by Amazon\u2014and the unicorn Gravis Robotics. Zurich-based Flexion, founded by former NVIDIA researchers and backed in part by NVIDIA\u2019s venture capital arm NVentures, has raised $50 million to build the \u201cAI brain\u201d for humanoids . Build: Where intelligence meets precision Once a robot has learned a task, it needs a body that can repeat it a million times, safely. That is where the depth of the Swiss industrial sector pays off. Consider Hexagon Robotics&#8217;s AEON humanoid, which is designed, engineered, and assembled in Greater Zurich. After validation programs with BMW Group and Schaeffler, the German supplier plans to put at least 1,000 AEONs to work in its factories worldwide by 2032 . AEON draws on the same precision culture that made St\u00e4ubli in Schwyz a global name in industrial robots and brought mobile robots into ETA&#8217;s watch factories in Solothurn. \u201cWhen you look specifically at this combination of robotics and physical AI, Greater Zurich is truly one of the core epicenters in the world, not just in Europe,\u201d says Arnaud Robert, president and CEO of Hexagon Robotics. Test: Where machines meet the unpredictable The hardest test for physical AI takes place in the world outside the lab. In Aargau, MESH brings robots onto construction sites, where no two days look alike. ANAVIA&#8217;s unmanned helicopters train in the open alpine valleys of Glarus. In Uri, Graub\u00fcnden, and Ticino, the Alpine Drone Consortium is creating test zones with steep terrain and fast-changing weather. And in Schaffhausen, Empa&#8217;s Competence Centre for Sustainability Robotics, tests machines built for sustainability goals. A machine that copes here can cope almost anywhere. Why global tech leaders build here Many of the world&#8217;s biggest tech companies recognized this region&#8217;s potential long ago. Google opened its Zurich engineering site, its largest outside the U.S., more than two decades ago; Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI followed. Newer arrivals come for physical AI itself: Chinese robot maker Estun Automation, which chose Zug as its gateway to Europe, and German humanoid maker NEURA Robotics, whose founder and CEO David Reger calls Greater Zurich \u201cthe ideal place to advance the next generation of humanoid systems.\u201d The talent is here to match. Switzerland continues to top IMD&#8217;s World Talent Ranking , Zurich ranks third in Europe for the number of AI engineers and second for their density , and QS World University Ranking named ETH Zurich the best university in Europe in 2025 . Roland Siegwart, head of the university\u2019s Autonomous Systems Lab, estimates that ETH trains as many robotics students and doctoral candidates as the Bay Area&#8217;s leading universities. One in three robotics leaders here comes from outside the region, yet the market is \u201cstill underserved,\u201d says Enact Intelligence founder and CEO Manuel Galliker. For companies hiring now, the window is open. Add political stability, predictable regulation, and strong intellectual property protection, which make the region a safe place to build, and it is no surprise that Switzerland tops WIPO&#8217;s 2026 Global Innovation Index , and that the Greater Zurich region has become a place where long-term R&D bets pay off. The United States is known for the capital. China is known for the speed. Greater Zurich is now known for the labs where physical AI is built and tested. For companies looking toward the future, the question is not only what to build, it is where. For R&D leaders weighing their next location, Greater Zurich Area offers a confidential introduction to research partners, test environments, and talent across the region. Start the conversation . This content was produced by the Greater Zurich Area. It was not written by MIT Technology Review\u2019s editorial staff.",
+      "author": "Greater Zurich Area",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "sponsored"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.06666666666666667,
+      "final_score": 0.3885843726569941
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-11-30T13:35:52",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>",
+      "content": null,
+      "author": "denysvitali",
+      "score": 397,
+      "num_comments": 828,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50699609,
+        "hn_url": "https://news.ycombinator.com/item?id=50699609",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 0.059259259259259255,
+      "final_score": 0.37853656355047993
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_type": "rss",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-11-30T08:00:00",
+      "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "content": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "openai-blog",
+        "startup"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.03888888888888889,
+      "final_score": 0.3730089759434524
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_type": "rss",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-11-30T00:00:00",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "openai-blog",
+        "company"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.05555555555555555,
+      "final_score": 0.3725327854610615
+    },
+    {
+      "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+      "url": "https://arxiv.org/abs/2611.39190v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-11-29T00:49:41",
+      "summary": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPT...",
+      "content": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPTAQ at 3-bit; at 2-bit, where GPTQ and AWQ collapse to near-random accuracy, it outperforms all baselines.",
+      "author": "Deng Pan, Grigorii Khvatskii, Xiaobao Huang, Peiyu Li, Shangqian Gao...",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39190v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39190v1.pdf",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "all_authors": [
+          "Deng Pan",
+          "Grigorii Khvatskii",
+          "Xiaobao Huang",
+          "Peiyu Li",
+          "Shangqian Gao",
+          "Ting Hua",
+          "Nitesh V. Chawla"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 0.09444444444444444,
+      "final_score": 0.3673991052780258
+    },
+    {
+      "title": "OEIS-Equiv: Evaluating Code Reasoning in Large Language Models via Equivalence Proofs",
+      "url": "https://arxiv.org/abs/2611.39250v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CL]",
+      "published_at": "2026-11-29T02:29:53",
+      "summary": "Large language models (LLMs) are increasingly used to turn natural language into code. But does this mean LLMs can reason about code? Existing evaluations can hardly tell, because most use familiar code and check only answers. We therefore turn to code that is valid but unfamiliar. We pair a program found by automated search, written in a Lean 4 domain-specific language, with one that an LLM generated for the same integer sequence. We then ask models to prove the two equivalent. Accordingly, we introduce OEIS-Equiv: 200 such tasks, each with a Lean-verified reference proof. DeepSeek-V4-Pro, which wrote all the LLM-generated programs, proves no pair equivalent, even after reasoning for tens of thousands of tokens per task. No other model proves more than a few. Even on tasks that a single line of automated tactics can prove, most are proved by no model. Thus, for LLMs, writing correct code and reasoning about code are not the same thing.",
+      "content": "Large language models (LLMs) are increasingly used to turn natural language into code. But does this mean LLMs can reason about code? Existing evaluations can hardly tell, because most use familiar code and check only answers. We therefore turn to code that is valid but unfamiliar. We pair a program found by automated search, written in a Lean 4 domain-specific language, with one that an LLM generated for the same integer sequence. We then ask models to prove the two equivalent. Accordingly, we introduce OEIS-Equiv: 200 such tasks, each with a Lean-verified reference proof. DeepSeek-V4-Pro, which wrote all the LLM-generated programs, proves no pair equivalent, even after reasoning for tens of thousands of tokens per task. No other model proves more than a few. Even on tasks that a single line of automated tactics can prove, most are proved by no model. Thus, for LLMs, writing correct code and reasoning about code are not the same thing.",
+      "author": "Yehua Lin, Yin Chen",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CL",
+        "cs.CL"
+      ],
+      "metadata": {
+        "arxiv_id": "2611.39250v1",
+        "pdf_url": "https://arxiv.org/pdf/2611.39250v1.pdf",
+        "categories": [
+          "cs.CL"
+        ],
+        "all_authors": [
+          "Yehua Lin",
+          "Yin Chen"
+        ],
+        "primary_category": "cs.CL"
+      },
+      "relevance_score": 0.08333333333333333,
+      "final_score": 0.36444573209871034
+    }
+  ],
+  "summary": {
+    "sources": 9,
+    "top_source": "MIT Technology Review AI",
+    "date_range": {
+      "start": "2026-11-26T11:37:17",
+      "end": "2026-11-30T22:15:02"
+    }
+  }
+}

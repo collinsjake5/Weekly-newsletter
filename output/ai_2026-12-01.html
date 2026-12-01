@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Weekly Digest - Week 49</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            color: #1e40af;
+            margin: 0 0 5px 0;
+            font-size: 28px;
+        }
+        .header .date {
+            color: #6b7280;
+            font-size: 14px;
+        }
+        .stats {
+            background-color: #eff6ff;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .stats span {
+            margin: 0 15px;
+            color: #1e40af;
+            font-weight: 500;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            color: #1e40af;
+            font-size: 20px;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .story {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .story:last-child {
+            border-bottom: none;
+        }
+        .story-rank {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        .story-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .story-title a {
+            color: #1e40af;
+            text-decoration: none;
+        }
+        .story-title a:hover {
+            text-decoration: underline;
+        }
+        .story-meta {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+        .story-summary {
+            font-size: 14px;
+            color: #4b5563;
+            background-color: #f9fafb;
+            padding: 10px;
+            border-left: 3px solid #d1d5db;
+            margin: 0;
+        }
+        .paper {
+            margin-bottom: 18px;
+            padding: 12px;
+            background-color: #fefce8;
+            border-radius: 6px;
+        }
+        .paper-title a {
+            color: #854d0e;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .paper-title a:hover {
+            text-decoration: underline;
+        }
+        .paper-author {
+            font-size: 12px;
+            color: #a16207;
+            font-style: italic;
+        }
+        .paper-summary {
+            font-size: 13px;
+            color: #713f12;
+            margin-top: 8px;
+        }
+        .discussion {
+            margin-bottom: 15px;
+            padding: 12px;
+            background-color: #f0fdf4;
+            border-radius: 6px;
+        }
+        .discussion-title a {
+            color: #166534;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .discussion-meta {
+            font-size: 12px;
+            color: #15803d;
+        }
+        .news {
+            margin-bottom: 15px;
+        }
+        .news-title a {
+            color: #1e40af;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .news-meta {
+            font-size: 12px;
+            color: #6b7280;
+        }
+        .news-summary {
+            font-size: 14px;
+            color: #4b5563;
+        }
+        .quick-links {
+            background-color: #f9fafb;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .quick-links ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .quick-links li {
+            margin-bottom: 8px;
+        }
+        .quick-links a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .quick-links a:hover {
+            text-decoration: underline;
+        }
+        .quick-links .source {
+            color: #9ca3af;
+            font-size: 12px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #9ca3af;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Weekly Digest</h1>
+            <div class="date">Week 49 | December 01, 2026</div>
+        </div>
+
+        <div class="stats">
+            <span>📊 <strong>20</strong> items</span>
+            <span>📰 <strong>9</strong> sources</span>
+            <span>🏆 Top: <strong>MIT Technology Review AI</strong></span>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">🔥 Top Stories</h2>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">1</span>
+                    <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" target="_blank">State of Open Source on Hugging Face: Fall 2026</a>
+                </div>
+                <div class="story-meta">
+                    Hugging Face Blog | Nov 30
+                    
+                </div>
+                
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">2</span>
+                    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank">How agents are reshaping software engineering</a>
+                </div>
+                <div class="story-meta">
+                    Google AI Blog | Nov 30
+                    
+                </div>
+                <p class="story-summary">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">3</span>
+                    <a href="https://arxiv.org/abs/2611.39246v1" target="_blank">Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks</a>
+                </div>
+                <div class="story-meta">
+                    ArXiv [cs.AI] | Nov 29
+                    
+                </div>
+                <p class="story-summary">Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical alternative for constructing computer-use benchmark...</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">4</span>
+                    <a href="https://arxiv.org/abs/2611.39164v1" target="_blank">Right Domain, Wrong Code: Benchmarking LLMs on Multilingual Hierarchical Code Assignment</a>
+                </div>
+                <div class="story-meta">
+                    ArXiv [cs.CL] | Nov 28
+                    
+                </div>
+                <p class="story-summary">Can large language models reproduce the fine-grained distinctions of an established coding scheme? We introduce ManifestoBench, a multilingual benchmark derived from the Comparative Manifesto Project (CMP), with 150,000 code-stratified, human-coded q...</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">5</span>
+                    <a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench" target="_blank">Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</a>
+                </div>
+                <div class="story-meta">
+                    Hugging Face Blog | Nov 26
+                    
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">📚 Research Highlights</h2>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2611.39184v1" target="_blank">Semantic Apertures: Recognizing Structure Under Competing Visual Content</a></div>
+                <div class="paper-author">Kianoosh Vadaei, Melika Shirian, Mohammad Sabokrou</div>
+                <div class="paper-summary">An object&#39;s outline can provide cues to its identity even when it reveals unrelated visual content, as in a shape wiped into a fogged mirror. We introduce Semantic Apertures, a benchmark of 14,400 com...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2611.39243v1" target="_blank">Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?</a></div>
+                <div class="paper-author">Md Awsafur Rahman, Bowen Zhang, Umang Garg, B. S. Manjunath</div>
+                <div class="paper-summary">Multimodal agents increasingly work through long sequences of visual tasks. What happens when a recurring pattern lies outside the task? A home robot fetching household items might encounter Harry Pot...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2611.39225v1" target="_blank">Per-Light Reshading Learned from Single Images</a></div>
+                <div class="paper-author">Kuan Sheng Chen, Svetlana Lazebnik, David Forsyth</div>
+                <div class="paper-summary">To relight a room, you act on lights: switch on a ceiling light, dim a lamp and so on. Relighting a photograph should be the same. Given a single still image, we propose a model that produces a per-li...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2611.38593v1" target="_blank">Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps in Code and Math</a></div>
+                <div class="paper-author">Zhiyuan Ma</div>
+                <div class="paper-summary">In on-policy distillation, a teacher scores the reasoning its student writes, including choices the teacher would rarely make itself. We compared two ways to choose that teacher. One uses the teacher&#39;...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2611.39190v1" target="_blank">CMPQ: Compensatory Quantization via Input-Aware Hessian Damping</a></div>
+                <div class="paper-author">Deng Pan, Grigorii Khvatskii, Xiaobao Huang, Peiyu Li, Shangqian Gao...</div>
+                <div class="paper-summary">As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quanti...</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">💬 Community Buzz</h2>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank">People report Claude sabotages any ML-related projects/tasks</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 1039 | 💬 350</div>
+            </div>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://twitter.com/justalexoki/status/2127397764250456277" target="_blank">Cryptanalytic result from Anthropic: paper title leaked</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 534 | 💬 720</div>
+            </div>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank">We Must Pace the Frontier, Part 2</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 397 | 💬 828</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">📰 News & Announcements</h2>
+
+            <div class="news">
+                <div class="news-title"><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank">Here’s what you need to know about AI’s potential threat to encryption</a></div>
+                <div class="news-meta">MIT Technology Review AI | Nov 30</div>
+                <div class="news-summary">MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next....</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank">AI has helped crack the No. 1 problem in math. What now?</a></div>
+                <div class="news-meta">MIT Technology Review AI | Nov 30</div>
+                <div class="news-summary">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a confer...</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/" target="_blank">AI learns from us. How can we learn from AI?</a></div>
+                <div class="news-meta">MIT Technology Review AI | Nov 30</div>
+                <div class="news-summary">“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI w...</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/" target="_blank">Greater Zurich: A frontier lab for physical AI</a></div>
+                <div class="news-meta">MIT Technology Review AI | Nov 30</div>
+                <div class="news-summary">Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and H...</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank">Netomi unlocks the agentic web for the enterprise</a></div>
+                <div class="news-meta">OpenAI Blog | Nov 30</div>
+                <div class="news-summary">Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Generated on 2026-12-01 03:39 UTC<br>
+            This newsletter was compiled using the Weekly Newsletter Builder.
+        </div>
+    </div>
+</body>
+</html>
