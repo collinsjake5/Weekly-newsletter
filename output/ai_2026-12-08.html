@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Weekly Digest - Week 50</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            color: #1e40af;
+            margin: 0 0 5px 0;
+            font-size: 28px;
+        }
+        .header .date {
+            color: #6b7280;
+            font-size: 14px;
+        }
+        .stats {
+            background-color: #eff6ff;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .stats span {
+            margin: 0 15px;
+            color: #1e40af;
+            font-weight: 500;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            color: #1e40af;
+            font-size: 20px;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .story {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .story:last-child {
+            border-bottom: none;
+        }
+        .story-rank {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        .story-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .story-title a {
+            color: #1e40af;
+            text-decoration: none;
+        }
+        .story-title a:hover {
+            text-decoration: underline;
+        }
+        .story-meta {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+        .story-summary {
+            font-size: 14px;
+            color: #4b5563;
+            background-color: #f9fafb;
+            padding: 10px;
+            border-left: 3px solid #d1d5db;
+            margin: 0;
+        }
+        .paper {
+            margin-bottom: 18px;
+            padding: 12px;
+            background-color: #fefce8;
+            border-radius: 6px;
+        }
+        .paper-title a {
+            color: #854d0e;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .paper-title a:hover {
+            text-decoration: underline;
+        }
+        .paper-author {
+            font-size: 12px;
+            color: #a16207;
+            font-style: italic;
+        }
+        .paper-summary {
+            font-size: 13px;
+            color: #713f12;
+            margin-top: 8px;
+        }
+        .discussion {
+            margin-bottom: 15px;
+            padding: 12px;
+            background-color: #f0fdf4;
+            border-radius: 6px;
+        }
+        .discussion-title a {
+            color: #166534;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .discussion-meta {
+            font-size: 12px;
+            color: #15803d;
+        }
+        .news {
+            margin-bottom: 15px;
+        }
+        .news-title a {
+            color: #1e40af;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .news-meta {
+            font-size: 12px;
+            color: #6b7280;
+        }
+        .news-summary {
+            font-size: 14px;
+            color: #4b5563;
+        }
+        .quick-links {
+            background-color: #f9fafb;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        .quick-links ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .quick-links li {
+            margin-bottom: 8px;
+        }
+        .quick-links a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .quick-links a:hover {
+            text-decoration: underline;
+        }
+        .quick-links .source {
+            color: #9ca3af;
+            font-size: 12px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #9ca3af;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Weekly Digest</h1>
+            <div class="date">Week 50 | December 08, 2026</div>
+        </div>
+
+        <div class="stats">
+            <span>📊 <strong>20</strong> items</span>
+            <span>📰 <strong>7</strong> sources</span>
+            <span>🏆 Top: <strong>Hacker News</strong></span>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">🔥 Top Stories</h2>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">1</span>
+                    <a href="https://arxiv.org/abs/2612.08628v1" target="_blank">RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding</a>
+                </div>
+                <div class="story-meta">
+                    ArXiv [cs.LG] | Dec 05
+                    
+                </div>
+                <p class="story-summary">World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three r...</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">2</span>
+                    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank">Introducing mid-conversation instructions in the Gemini API</a>
+                </div>
+                <div class="story-meta">
+                    Google AI Blog | Dec 03
+                    
+                </div>
+                <p class="story-summary">Update system instructions and tools mid-conversation while preserving your prompt cache.</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">3</span>
+                    <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3" target="_blank">FreeCAD 26.3 released, moving to three releases a year</a>
+                </div>
+                <div class="story-meta">
+                    Hacker News | Dec 07
+                     | ⬆️ 321 | 💬 215
+                </div>
+                
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">4</span>
+                    <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a>
+                </div>
+                <div class="story-meta">
+                    MIT Technology Review AI | Dec 01
+                    
+                </div>
+                <p class="story-summary">Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and securit...</p>
+            </div>
+
+            <div class="story">
+                <div class="story-title">
+                    <span class="story-rank">5</span>
+                    <a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/" target="_blank">AI’s cryptography scare exposed a communication problem that isn’t going away</a>
+                </div>
+                <div class="story-meta">
+                    MIT Technology Review AI | Dec 07
+                    
+                </div>
+                <p class="story-summary">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult ma...</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">📚 Research Highlights</h2>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2612.08621v1" target="_blank">DETOX: Runtime Defense for Vision-Language-Action Models under Attack</a></div>
+                <div class="paper-author">Sangho Yun, Minsoo Kim, Hwanjo Yu</div>
+                <div class="paper-summary">An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive sp...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2612.08630v1" target="_blank">FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization</a></div>
+                <div class="paper-author">Zhuoqun Wu, Yuhan Rui, Kuangzhi Ge, Zijie Nie, Xiaowei Chi</div>
+                <div class="paper-summary">AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a froze...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2612.08550v1" target="_blank">FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality</a></div>
+                <div class="paper-author">Tianshi Cai, Zimu Wang, Xueqing Peng, Sophia Ananiadou, Jiahuan Pei</div>
+                <div class="paper-summary">LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes fi...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2612.07943v1" target="_blank">PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</a></div>
+                <div class="paper-author">Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama, Aurélien Bellet...</div>
+                <div class="paper-summary">We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...</div>
+            </div>
+
+            <div class="paper">
+                <div class="paper-title"><a href="https://arxiv.org/abs/2612.08622v1" target="_blank">DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference</a></div>
+                <div class="paper-author">Xiaolong Meng, Junping Du, Zhe Xue, Yingxia Shao, Zeli Guan...</div>
+                <div class="paper-summary">Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high a...</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">💬 Community Buzz</h2>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk" target="_blank">Stolen HashiCorp release keys put Terraform and Vault users at risk</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 65 | 💬 4</div>
+            </div>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://news.ycombinator.com/item?id=50797973" target="_blank">Ask HN: Is Learning a Waste of Time?</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 383 | 💬 357</div>
+            </div>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank">Claude now burns your own tokens preparing bug reports for Anthropic</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 581 | 💬 162</div>
+            </div>
+
+            <div class="discussion">
+                <div class="discussion-title"><a href="https://news.ycombinator.com/item?id=50795410" target="_blank">Ask HN: Were you notified by DoorDash about its 274M-account data breach?</a></div>
+                <div class="discussion-meta">Hacker News | ⬆️ 528 | 💬 155</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">📰 News & Announcements</h2>
+
+            <div class="news">
+                <div class="news-title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" target="_blank">Join Google and Kaggle’s new AI Evaluation Intensive</a></div>
+                <div class="news-meta">Google AI Blog | Dec 07</div>
+                <div class="news-summary">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/" target="_blank">OpenAI’s chief scientist: “We must establish a stopping point”</a></div>
+                <div class="news-meta">MIT Technology Review AI | Dec 07</div>
+                <div class="news-summary">Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I a...</div>
+            </div>
+
+            <div class="news">
+                <div class="news-title"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></div>
+                <div class="news-meta">OpenAI Blog | Dec 05</div>
+                <div class="news-summary">OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffe...</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Generated on 2026-12-08 02:50 UTC<br>
+            This newsletter was compiled using the Weekly Newsletter Builder.
+        </div>
+    </div>
+</body>
+</html>

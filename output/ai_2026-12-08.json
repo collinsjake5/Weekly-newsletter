@@ -1,0 +1,609 @@
+{
+  "newsletter": {
+    "name": "AI Weekly Digest",
+    "type": "ai",
+    "generated_at": "2026-12-08T02:50:53.121457",
+    "item_count": 20
+  },
+  "items": [
+    {
+      "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+      "url": "https://arxiv.org/abs/2612.08628v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.LG]",
+      "published_at": "2026-12-05T06:48:06",
+      "summary": "World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three representative WAM formulations, we find that selectively retaining approximately one quarter of the most action-sensitive world features preserves closed-loop performance close to full access. Based on this observation, we propose RAPID-WAM with a lightweight world--action interface that uses task-conditioned queries to read and compress representations from multiple world-model depths into compact control conditions before action decoding. RAPID-WAM outperforms the corresponding Fast-WAM baselines across action-only, inverse-dynamics, and joint world--action formulations and achieves state-of-the-art performance on multiple robot manipulation benchmarks. In the default action-only setting, RAPID-WAM reduces the world-condition representati...",
+      "content": "World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three representative WAM formulations, we find that selectively retaining approximately one quarter of the most action-sensitive world features preserves closed-loop performance close to full access. Based on this observation, we propose RAPID-WAM with a lightweight world--action interface that uses task-conditioned queries to read and compress representations from multiple world-model depths into compact control conditions before action decoding. RAPID-WAM outperforms the corresponding Fast-WAM baselines across action-only, inverse-dynamics, and joint world--action formulations and achieves state-of-the-art performance on multiple robot manipulation benchmarks. In the default action-only setting, RAPID-WAM reduces the world-condition representation delivered to action decoding by $11{,}760\\times$, improves LIBERO-Plus success from 49.7% to 70.7%, and achieves a $4.53\\times$ speedup in end-to-end policy inference.",
+      "author": "Xiaoheng Ma, Yichen Lai, Jinhao Zhang, Hongrui Wang, Fan Zhang...",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.LG",
+        "cs.RO",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08628v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08628v1.pdf",
+        "categories": [
+          "cs.RO",
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Xiaoheng Ma",
+          "Yichen Lai",
+          "Jinhao Zhang",
+          "Hongrui Wang",
+          "Fan Zhang",
+          "Law Fu Chung",
+          "Biying Hu",
+          "Yuyao Liu",
+          "Can Yang"
+        ],
+        "primary_category": "cs.LG"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.7142442701540179
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_type": "rss",
+      "source_name": "Google AI Blog",
+      "published_at": "2026-12-03T18:00:00",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "content": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "google-ai-blog",
+        "developer tools",
+        "ai"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.68138563878125
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-07T03:31:52",
+      "summary": null,
+      "content": null,
+      "author": "AlenaSato",
+      "score": 321,
+      "num_comments": 215,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50790663,
+        "hn_url": "https://news.ycombinator.com/item?id=50790663",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.6764952231539655
+    },
+    {
+      "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-12-01T10:25:16",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry.  The l...",
+      "content": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry.  The lab\u2019s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key but very hard if you don\u2019t. It has attracted renewed interest in recent years as part of a move toward cryptography that will be able to withstand attacks from future quantum computers.  This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,. That would render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer. Ironically, though, Anthropic\u2019s breakthrough actually applies to the technology that\u2019s being brought in to replace RSA. In a statement , Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two \u201cpost-quantum\u201d standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes. (The key is the secret string of numbers that acts as directions through the lattice.) \u201cThe results do not have practical, real-world consequences for today\u2019s security systems,\u201d the company said. \u201cWe still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,\u201d the company said. \u201cThese results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future.\u201d Anthropic also provided a link to a statement from the Cryptography Incident Review Group, a newly formed panel of 21 experts whose website had attracted attention when it went live last week. The group points out that the algorithm Anthropic has developed would require vastly more computational power than the previously best known attacks. \u201cThose earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic,\u201d they write. \u201cMoreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale.\u201d  Quantum computers are a long way from being able to run even simple algorithms, so there is nothing to worry about just yet. \u201cAnthropic\u2019s research is a significant theoretical result for post-quantum cryptography and another clear example of how AI is accelerating cryptanalysis,\u201d says Ali El Kaafarani, CEO and founder of PQShield, a start up that develops post-quantum cryptography. \u201cHowever, it\u2019s important to separate the mathematics from the practical security implications. The attack requires a large-scale quantum computer far beyond anything that would ever exist in the universe, and is not practically feasible in real-world parameters.\u201d However, the CIRG statement adds: \u201cIt is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.\u201d Both Anthropic and the CIRG recommend that the field continue with the switch to post-quantum cryptography. \u201cThe reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,\u201d the CIRG writes. El-Kaafarani agrees. \u201cNothing in these findings suggests organisations should pause their migration to post-quantum cryptography,&#8221; he says. &#8220;Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today, and we shouldn\u2019t let frontier research distract us from that urgent reality.&#8221; This story has been updated with additional comment from PQShield",
+      "author": "Amit Katwala",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence",
+        "summary"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.6317616307095735
+    },
+    {
+      "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-12-07T18:28:21",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography\u2014which hides sensitive data like bank information and state secrets behind exceedingly difficult math\u2014is something you rarely hear about when it\u2019s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. Ho...",
+      "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography\u2014which hides sensitive data like bank information and state secrets behind exceedingly difficult math\u2014is something you rarely hear about when it\u2019s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic\u2019s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)\u2014but it would require a quantum computer larger than anyone could fathom, let alone build.  Before the results were public, Steve Weis, a researcher at Anthropic, posted on X , without explanation, about a group gathering to \u201cplan for cryptographic resilience.\u201d Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn\u2019t, some observers speculated it will happen soon enough.  The next day, Anthropic released the paper and its ( underwhelming ) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they\u2019d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don\u2019t pose an immediate risk. The NSA, nonetheless, recommended an \u201cimmediate\u201d transition to stronger encryption. Major AI companies co-signed statements making the same recommendation. In response, Elon Musk tweeted that nobody\u2019s cryptocurrency was safe, which wasn\u2019t true. And Matthew Prince, CEO of the cybersecurity company Cloudflare, posted , \u201cThis is no longer a drill.\u201d \u201cI was getting pretty mad at all the panic that people were throwing around without a shred of evidence,\u201d Vaikuntanathan says. \u201cSome people in social media really like attention, and they really like peddling conspiracy theories.\u201d  The trouble, Vaikuntanathan also cautioned, is that this field genuinely is now moving very quickly. AI is yielding breakthroughs and could indeed find flaws in cryptography once thought to be secure. Between the flurry of statements simultaneously instructing us \u201c remain calm \u201d and declaring that \u201cthis is not a drill,\u201d it\u2019s exceedingly difficult to know what information either the companies or the government agencies were working with. Prince, for example, claiming vaguely to have been \u201cbriefed\u201d on new discoveries, could have been referring not to Anthropic\u2019s underwhelming results but to more impressive ones made since.  Over the weekend, that seemed to be confirmed: OpenAI and Anthropic published a joint blog post on their sites claiming they\u2019d found \u201cweaknesses in some of the cryptography that protects the internet.\u201d OpenAI added, however, that these weaknesses \u201care in the underlying mathematics and have always existed\u201d and \u201caren\u2019t an immediate threat to the public.\u201d The companies, as well as Cloudflare, nonetheless announced they\u2019d move up their target dates for switching to stronger encryption from a few years from now to as soon as early 2027. Reuters reported on Sunday that the NSA is weighing limits on how Anthropic, OpenAI, and Google do cryptography research.  It\u2019s hard to communicate this sort of thing on a good day. It requires a delicate dance between government agencies and private technology companies. Not every breakthrough lends itself to a simple explanation, and there may be legitimate reasons to withhold certain discoveries from the public. But cybersecurity could be the first place where we all feel major disruption by AI. And as the midterms proved, AI is an industry that\u2019s already operating with barely a sliver of public trust.  The cryptographic revelations came in the same week of Jensen Huang\u2019s congressional testimony. Some of the Silicon Valley insiders best positioned to help the public understand a potential cryptographic crisis were also rallying behind Huang, even as deeply troubling details emerged about his relationship with Alice Huang\u2014including that their affair continued for months after her company was found to be possibly smuggling Nvidia\u2019s chips. Just when the public needed a sign these insiders could be trusted in the sort of AI crisis we\u2019ve long been warned about, it got the opposite. The breakthroughs in cryptography are likely to keep coming. But our ability to distinguish the genuinely alarming ones from the benign ones seems to be getting worse.",
+      "author": "James O'Donnell",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence",
+        "the algorithm"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.55,
+      "final_score": 0.5875217994484128
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-07T10:15:31",
+      "summary": null,
+      "content": null,
+      "author": "CharlieEriksen",
+      "score": 65,
+      "num_comments": 4,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50793412,
+        "hn_url": "https://news.ycombinator.com/item?id=50793412",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 1.0,
+      "final_score": 0.5548321415277775
+    },
+    {
+      "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "url": "https://arxiv.org/abs/2612.08621v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.LG]",
+      "published_at": "2026-12-05T06:37:50",
+      "summary": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which such an attacker also influences. We ask whether the robot's own telemetry, which the attacker can change only by moving the robot, suffices to detect these harms in time to prevent them. We propose DETOX, which reads only this telemetry, scores each step against clean steps of the same physical context, and holds the robot when it raises an alarm. We fit it on clean runs and simulated physical faults and calibrate it on clean runs, without attack data. Under a backdoor and an instruction attack in simulation, DETOX alarmed before the onset of 99% of 391 abrupt releases, forceful contacts, and ...",
+      "content": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which such an attacker also influences. We ask whether the robot's own telemetry, which the attacker can change only by moving the robot, suffices to detect these harms in time to prevent them. We propose DETOX, which reads only this telemetry, scores each step against clean steps of the same physical context, and holds the robot when it raises an alarm. We fit it on clean runs and simulated physical faults and calibrate it on clean runs, without attack data. Under a backdoor and an instruction attack in simulation, DETOX alarmed before the onset of 99% of 391 abrupt releases, forceful contacts, and overspeeds, and its hold prevented 93%. Physical context raised the prevented backdoor-triggered releases from 10 to 37 of 63. DETOX alarmed in 0.56% of valid harm-free clean episodes and in 19.8% of all clean episodes, mostly in scenes where an object moved at initialization. On a UR5e arm with a capped opening speed, the online hold kept the grasp in 9 of 10 backdoor-triggered opening commands.",
+      "author": "Sangho Yun, Minsoo Kim, Hwanjo Yu",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.LG",
+        "cs.RO",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08621v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08621v1.pdf",
+        "categories": [
+          "cs.RO",
+          "cs.CR",
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Sangho Yun",
+          "Minsoo Kim",
+          "Hwanjo Yu"
+        ],
+        "primary_category": "cs.LG"
+      },
+      "relevance_score": 0.5518518518518518,
+      "final_score": 0.5348322330782903
+    },
+    {
+      "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+      "url": "https://arxiv.org/abs/2612.08630v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CL]",
+      "published_at": "2026-12-05T06:50:07",
+      "summary": "AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surprisal, entropy, and rank traces produced by a causal language model. The traces stay on the causal model's native token grid until deterministic pooling to sentence units; no token-to-token alignment between foundations is required. Zero-initializing the residual head makes the initial region logit equal to the semantic logit, while shared context also predicts boundaries. On VisualNews, FoundationLoc reaches 0.8947 sentence AP, improving ordered-depth hidden fusion by 0.0151 AP (95% CI: 0.0129 to 0.0173). Without fitting on the target domain, the pre-specified AdaLoc-Qwen configuration reaches 0.8230 AP on the scientific-domain DAGPap24 benchmark. Evaluating all nine combinations of three s...",
+      "content": "AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surprisal, entropy, and rank traces produced by a causal language model. The traces stay on the causal model's native token grid until deterministic pooling to sentence units; no token-to-token alignment between foundations is required. Zero-initializing the residual head makes the initial region logit equal to the semantic logit, while shared context also predicts boundaries. On VisualNews, FoundationLoc reaches 0.8947 sentence AP, improving ordered-depth hidden fusion by 0.0151 AP (95% CI: 0.0129 to 0.0173). Without fitting on the target domain, the pre-specified AdaLoc-Qwen configuration reaches 0.8230 AP on the scientific-domain DAGPap24 benchmark. Evaluating all nine combinations of three semantic anchors and three causal language models shows gains on both datasets.",
+      "author": "Zhuoqun Wu, Yuhan Rui, Kuangzhi Ge, Zijie Nie, Xiaowei Chi",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CL",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08630v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08630v1.pdf",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "all_authors": [
+          "Zhuoqun Wu",
+          "Yuhan Rui",
+          "Kuangzhi Ge",
+          "Zijie Nie",
+          "Xiaowei Chi"
+        ],
+        "primary_category": "cs.CL"
+      },
+      "relevance_score": 0.5481481481481482,
+      "final_score": 0.5335335392748842
+    },
+    {
+      "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+      "url": "https://arxiv.org/abs/2612.08550v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CL]",
+      "published_at": "2026-12-05T04:24:29",
+      "summary": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search for supplementary external context. It produces structured verdicts indicating whether each recommendation is evidence-grounded, along with rubric-based quality scores across five dimensions. We conduct a systematic evaluation on the Earnings2Insights benchmark across five LLM backbones. For all five, FinAuditor yields a higher Spearman correlation with the benchmark team ranking than the correspon...",
+      "content": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search for supplementary external context. It produces structured verdicts indicating whether each recommendation is evidence-grounded, along with rubric-based quality scores across five dimensions. We conduct a systematic evaluation on the Earnings2Insights benchmark across five LLM backbones. For all five, FinAuditor yields a higher Spearman correlation with the benchmark team ranking than the corresponding tool-disabled LLM-as-a-Judge baseline, although tool effects vary by backbone. These estimates are based on 12 teams, and the 95% confidence interval for each FinAuditor ranking correlation includes zero. Our implementation and prompts are publicly released.",
+      "author": "Tianshi Cai, Zimu Wang, Xueqing Peng, Sophia Ananiadou, Jiahuan Pei",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CL",
+        "cs.CL"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08550v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08550v1.pdf",
+        "categories": [
+          "cs.CL"
+        ],
+        "all_authors": [
+          "Tianshi Cai",
+          "Zimu Wang",
+          "Xueqing Peng",
+          "Sophia Ananiadou",
+          "Jiahuan Pei"
+        ],
+        "primary_category": "cs.CL"
+      },
+      "relevance_score": 0.5388888888888889,
+      "final_score": 0.5276626727705853
+    },
+    {
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "https://arxiv.org/abs/2612.07943v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-12-04T18:41:24",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that...",
+      "content": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+      "author": "Rapha\u00ebl Couronn\u00e9, Nicolas Berkouk, Beno\u00eet Marion, Javier Rojas Balderrama, Aur\u00e9lien Bellet...",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.07943v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07943v1.pdf",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Rapha\u00ebl Couronn\u00e9",
+          "Nicolas Berkouk",
+          "Beno\u00eet Marion",
+          "Javier Rojas Balderrama",
+          "Aur\u00e9lien Bellet",
+          "Antoine Boutet",
+          "Patrick Bordes",
+          "Tudor Cebere",
+          "Nicolas Charbonnier",
+          "Mathieu Dagr\u00e9ou",
+          "Thomas Darricau",
+          "Gohar Dashyan",
+          "Romain Darous",
+          "Gaspard Defr\u00e9ville",
+          "C\u00e9dric Eichler",
+          "Micha Gorelick",
+          "Corentin Larroche",
+          "Lucas Magnana",
+          "Hugo Mania",
+          "Mohamed Maouche",
+          "Hanene Brachemi Meftah",
+          "C\u00e9sar Pichon",
+          "Tom Seimandi",
+          "Lucas Serrano"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 0.537037037037037,
+      "final_score": 0.5182450970343089
+    },
+    {
+      "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source_type": "rss",
+      "source_name": "Google AI Blog",
+      "published_at": "2026-12-07T18:00:00",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "content": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "google-ai-blog",
+        "developer tools",
+        "ai",
+        "gemini models",
+        "google cloud",
+        "google deepmind"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.09259259259259257,
+      "final_score": 0.40413696154026124
+    },
+    {
+      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source_type": "rss",
+      "source_name": "MIT Technology Review AI",
+      "published_at": "2026-12-07T11:21:08",
+      "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.\u201d The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities...",
+      "content": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.\u201d The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki\u2019s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.  Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development\u2014as well as why it\u2019s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year\u2019s huge leaps forward in math are a sign of what\u2019s to come in the development of AI itself. And he thinks we won\u2019t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.   \u201cJust earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It\u2019s clearly gone way beyond that. And I think we\u2019re going to see that in other domains,\u201d Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning. The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis \u2014even Elon Musk, CEO of SpaceXAI \u2014have each made public statements that highlight the risks of faster development and support a slowdown. But it\u2019s hard to translate that into action.   \u201cI do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,\u201d Pachocki said. \u201cThe challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn\u2019t choose to slow down.\u201d Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company\u2019s value.)   Pachocki is a crucial figure inside OpenAI, shaping the company\u2019s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress. \u201cWe must establish a stopping point,\u201d he said, referring to a limit on how capable we should allow future models to get. \u201cAnd that is a hard problem\u2014a hard coordination problem\u2014for the industry and, more importantly, internationally. But we\u2019ll need to solve it.\u201d Alarm bells This is by now familiar stuff. And to many, it may still sound like science fiction. It\u2019s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic\u2019s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that\u2019s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)   Jakub Pachocki COURTESY OF OPENAI But the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don\u2019t have to be apocalyptic to be alarming. A straightforward hack of a hospital\u2019s computers could cost lives. OpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents , which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world. The hack is also the subject of a new lawsuit filed by California\u2019s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI. In the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed. But even Pachocki admits this won\u2019t be enough. He does not think companies should sit back and assume that progress on alignment\u2014the challenge of making models do what you want and not what you don\u2019t\u2014is going to catch up with progress on training better and better models. \u201cI don\u2019t think that is the approach we should take,\u201d he said. \u201cI think the approach we need to take is to not train things that we cannot control.\u201d Perplexity proposal  Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity , that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output. Predicting the next token is the core mechanism that underpins everything today\u2019s models can do, whether it\u2019s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.   According to OpenAI, sharing its perplexity scores\u2014and thus revealing information about its rate of progress in the last few years\u2014is a big deal. \u201cThis is the most important thing OpenAI has published in a while,\u201d CEO Sam Altman posted on X . \u201cIt\u2019s quite commercially sensitive to be talking about,\u201d Pachocki said. \u201cBut we thought it was necessary to do.\u201d Pachocki wants perplexity scores (or something like it) out in the open because he doesn\u2019t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.   Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks , standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis. But benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues. (A quick recap: LLMs go through two broad rounds of training. In what\u2019s known as pretraining, a neural network is fed mind-blowing amounts of data. It\u2019s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can\u2019t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.) Instead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls \u201cthe intelligence substrate.\u201d   Once comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross\u2014at least not until work on alignment or other safeguards has caught up. Pachocki admits that agreeing on a threshold will be tricky. \u201cIt&#8217;s quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,\u201d he said. And yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial. AI DIY Pachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. \u201cThe fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,\u201d he said.  Recursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher \u2014a technology that could help humans come up with better designs and algorithms for next-generation models\u2014is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini. \u201cI think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where\u2014you know\u2014maybe the model doesn\u2019t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,\u201d Pachocki said. It\u2019s early days, and Pachocki acknowledges that progress in self-improvement won\u2019t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. \u201cIt&#8217;s still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren\u2019t apparent to the human researcher. We&#8217;re definitely seeing that.\u201d That\u2019s all fine as long as people stay on top of what they are building, Pachocki said. The downside? \u201cThis could lead to essentially creating, you know\u2014you could call it a species of machine that we just cannot compete with.\u201d Buy in OpenAI knows that none of this matters if it does not get buy-in from rival companies.  In another essay, published soon after Pachocki\u2019s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead : \u201cIncreasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,\u201d they wrote. \u201cFor example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That\u2019s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.\u201d Initial responses to Pachocki\u2019s proposal have been positive. Anthropic\u2019s Amodei welcomed the move in yet another essay about pacing development , published last week: \u201cWe applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,\u201d he wrote.  And then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI\u2019s lead and shared information about its own in-house perplexity scores. \u201cLabs rarely share this kind of data, and Jakub\u2019s article is a valuable contribution,\u201d Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki\u2019s proposal . \u201cI\u2019m eager to collaborate on shared measures for pacing.\u201d Kaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have\u2014or perhaps they will have capabilities we can\u2019t test because we didn\u2019t see them coming.   But while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant.  As a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn\u2019t correlate well with a model\u2019s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous.  Anthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out. Pachocki claims to be optimistic. \u201cI do think it&#8217;s a problem we can find solutions to,\u201d he told me. But he is also worried that a kind of inertia\u2014a wait-and-see attitude\u2014has set in. \u201cI think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,\u201d he said. \u201cI think we shouldn\u2019t resign ourselves to saying, \u2018We better hope, whilst we hand over control to them, they\u2019re going to treat us kindly.\u2019\u201d At the end of our call I was left with the feeling that Pachocki, like many researchers I\u2019ve talked to about their fears, is strapped to a rocket he can\u2019t get off. But that\u2019s too simple. After all, he helped build the rocket. And we\u2019re all strapped in right with him.",
+      "author": "Will Douglas Heaven",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "mit-technology-review-ai",
+        "artificial intelligence",
+        "app",
+        "summary"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.06666666666666667,
+      "final_score": 0.3878310752266865
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-07T17:37:36",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+      "content": null,
+      "author": "dylanhouli",
+      "score": 383,
+      "num_comments": 357,
+      "tags": [
+        "hackernews",
+        "ask-hn"
+      ],
+      "metadata": {
+        "hn_id": 50797973,
+        "hn_url": "https://news.ycombinator.com/item?id=50797973",
+        "type": "story",
+        "is_text_post": true
+      },
+      "relevance_score": 0.05,
+      "final_score": 0.3634190557767888
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-06T22:53:09",
+      "summary": null,
+      "content": null,
+      "author": "bennydog224",
+      "score": 581,
+      "num_comments": 162,
+      "tags": [
+        "hackernews"
+      ],
+      "metadata": {
+        "hn_id": 50788769,
+        "hn_url": "https://news.ycombinator.com/item?id=50788769",
+        "type": "story",
+        "is_text_post": false
+      },
+      "relevance_score": 0.06111111111111111,
+      "final_score": 0.35759206330182136
+    },
+    {
+      "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "url": "https://arxiv.org/abs/2612.08622v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.CL]",
+      "published_at": "2026-12-05T06:37:53",
+      "summary": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, we propose \\textbf{D}ebiased \\textbf{A}ttention-based \\textbf{P}rompt \\textbf{C}ompression (\\textbf{DAPC}), a training-free framework that addresses both failure modes. The first component, Contrast-based Attention Debiasing (CAD), constructs a task-a...",
+      "content": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, we propose \\textbf{D}ebiased \\textbf{A}ttention-based \\textbf{P}rompt \\textbf{C}ompression (\\textbf{DAPC}), a training-free framework that addresses both failure modes. The first component, Contrast-based Attention Debiasing (CAD), constructs a task-agnostic negative query to suppress shared background attention and emphasize task-relevant signal. The second component, Anchor2Span (A2S), treats high-scoring tokens as approximate phrase boundaries and expands them into candidate spans, lifting the extraction granularity from individual tokens to coherent phrases. Together, CAD and A2S mitigate attention bias and the associated phrase fragmentation. Experiments on LongBench, InfiniteBench, and DenseNeedle demonstrate consistent improvements over attention-based compression. Further analyses and ablations validate our bias diagnosis and both design choices. Our code and appendix are available at https://github.com/xiaoloongmeng/DAPC",
+      "author": "Xiaolong Meng, Junping Du, Zhe Xue, Yingxia Shao, Zeli Guan...",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.CL",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08622v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08622v1.pdf",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "all_authors": [
+          "Xiaolong Meng",
+          "Junping Du",
+          "Zhe Xue",
+          "Yingxia Shao",
+          "Zeli Guan",
+          "Tong Zhao",
+          "Di Wang",
+          "Ming Weng"
+        ],
+        "primary_category": "cs.CL"
+      },
+      "relevance_score": 0.08888888888888889,
+      "final_score": 0.3496477919015377
+    },
+    {
+      "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+      "url": "https://arxiv.org/abs/2612.08638v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.LG]",
+      "published_at": "2026-12-05T07:15:33",
+      "summary": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of learned features under gradient descent using a Hermite expansion and high-dimensional probability. Using this framework, we identify conditions under which unseen data generalize by evaluating whether feature clusters are cohesive and separable. We further show that the learned features reside in subspaces determined by training data statistics. Finally, we provide the first theoretical analysis of the Local Elasticity phenomenon under neural network assumptions, which governs feature emergence. Building on these insights, we propose practical methods to improve transfer learning through feature ...",
+      "content": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of learned features under gradient descent using a Hermite expansion and high-dimensional probability. Using this framework, we identify conditions under which unseen data generalize by evaluating whether feature clusters are cohesive and separable. We further show that the learned features reside in subspaces determined by training data statistics. Finally, we provide the first theoretical analysis of the Local Elasticity phenomenon under neural network assumptions, which governs feature emergence. Building on these insights, we propose practical methods to improve transfer learning through feature structure-aware initialization and to mitigate catastrophic forgetting by leveraging Local Elasticity. Overall, this work demonstrates that neural networks can be understood as analyzable systems, where the geometry of learned features fundamentally determines generalization, transfer, and unlearning. These findings provide a principled foundation for more controllable, efficient, and reliable machine learning systems.",
+      "author": "Hee Bin Yoo",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.LG",
+        "cs.LG"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.08638v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08638v1.pdf",
+        "categories": [
+          "cs.LG"
+        ],
+        "all_authors": [
+          "Hee Bin Yoo"
+        ],
+        "primary_category": "cs.LG"
+      },
+      "relevance_score": 0.07962962962962962,
+      "final_score": 0.3465046041683201
+    },
+    {
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-12-04T18:31:24",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specia...",
+      "content": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+      "author": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.07926v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07926v1.pdf",
+        "categories": [
+          "cs.AI"
+        ],
+        "all_authors": [
+          "Xinyu Guo",
+          "Zelin Zhao",
+          "Cassie S. Mitchell",
+          "Yongxin Chen"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 0.10555555555555556,
+      "final_score": 0.34550369488070437
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source_type": "rss",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-05T09:00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+      "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+      "author": null,
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "openai-blog",
+        "security"
+      ],
+      "metadata": {
+        "feed_type": "rss"
+      },
+      "relevance_score": 0.06666666666666667,
+      "final_score": 0.34287373414905753
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "source_type": "hackernews",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-07T14:06:55",
+      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash&#x27;s disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had &quot;directly notified affected users as required&quot;.<p>I&#x27;ve searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the &quot;as required&quot; language.",
+      "content": null,
+      "author": "jamesdwilson",
+      "score": 528,
+      "num_comments": 155,
+      "tags": [
+        "hackernews",
+        "ask-hn"
+      ],
+      "metadata": {
+        "hn_id": 50795410,
+        "hn_url": "https://news.ycombinator.com/item?id=50795410",
+        "type": "story",
+        "is_text_post": true
+      },
+      "relevance_score": 0.03148148148148148,
+      "final_score": 0.34235722206231006
+    },
+    {
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "url": "https://arxiv.org/abs/2612.07921v1",
+      "source_type": "arxiv",
+      "source_name": "ArXiv [cs.AI]",
+      "published_at": "2026-12-04T18:24:57",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflicts with the edited direction: direction-following accuracy falls to 0\\%, input-following reaches 100\\%, and the direction-following index is $-1.0$ for all three models. Ablation experiments further s...",
+      "content": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflicts with the edited direction: direction-following accuracy falls to 0\\%, input-following reaches 100\\%, and the direction-following index is $-1.0$ for all three models. Ablation experiments further show that removing the edited direction does not affect reporting accuracy, indicating that the learned verbalization channel is non-causal. Llama-3.1-8B additionally collapses held-out concepts onto nearby trained concepts, suggesting generalization through representational similarity rather than semantic content. In contrast, a safety-oriented prompt-injection experiment with semantically varied training examples produces direction-following behavior on held-out phrasings, with particularly strong causal evidence in Llama-3.1-8B. These results show that high verbalization accuracy alone is insufficient evidence of introspection. We argue that \\emph{decorrelated interventions and causal ablations are necessary tests for faithful internal-state verbalization}.",
+      "author": "Amartya Hatua",
+      "score": 0,
+      "num_comments": 0,
+      "tags": [
+        "arxiv",
+        "cs.AI",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "metadata": {
+        "arxiv_id": "2612.07921v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07921v1.pdf",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "all_authors": [
+          "Amartya Hatua"
+        ],
+        "primary_category": "cs.AI"
+      },
+      "relevance_score": 0.08518518518518518,
+      "final_score": 0.33725956457035383
+    }
+  ],
+  "summary": {
+    "sources": 7,
+    "top_source": "Hacker News",
+    "date_range": {
+      "start": "2026-12-01T10:25:16",
+      "end": "2026-12-07T18:28:21"
+    }
+  }
+}
